@@ -3,8 +3,9 @@
 :HL["/_next/static/media/IBMPlexMono_Medium_latin-s.p.20078--xy7uer.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/IBMPlexMono_Regular_latin-s.p.3lt1hzjms2b6z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/SourceSerif4_latin-s.p.1xxjfwp6tt446.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/3a65agvdeknbd.css","style"]
 :HL["/brand/logo.svg","image"]
 :HL["/paper-grain.svg","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"page","t":"d","k":"for-accountants","s":["demo","modules","og.png","sign-in"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"F1BocmUDxxencIO1wn5v1","t":{"t":{"s":"","h":131156,"c":"$Q1"}}}
+0:{"b":"mmkgxISjKGuNx6B8jI6Ud","t":{"t":{"s":"","h":131156,"c":"$Q1"}}}
