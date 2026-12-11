@@ -1,4 +1,5 @@
 "use client";
+import { Team } from "./Team";
 import {scrollReveals} from "@/lib/scroll-reveals";
 import {useEffect,useRef,useState} from "react";
 import {demo,dateLabel,records} from "@/data/demo";
@@ -81,6 +82,7 @@ export function MemoExperience(){
    </Paper>
    <PhaseTwoScenes motion={motion}/>
    <PhaseThreeScenes motion={motion}/>
+   <Team showPageLink />
    <footer className="footer-complete" id="phase-checkpoint"><div className="footer-top"><a href="#memo" aria-label="Back to RunwayMemo"><img src="/brand/logo.svg" width="195" height="29" alt="RunwayMemo"/></a><span className="file-closed">FILE CLOSED</span></div><SiteDirectoryFooter/><CompanyAddress/><nav className="footer-links" aria-label="Footer navigation"><a href="#sources">The sources</a><a href="#workflow">The review loop</a><a href="#offers">Proposed modules</a><DemoLink>Demo workbench</DemoLink><a href="#controls">Controls</a><a href="#pilot-form" onClick={()=>track("pilot_request",{surface:"form"})}>Pilot request</a><a href="#privacy">Privacy & deletion</a></nav><div className="footer-bottom"><p>RunwayMemo · Concept preview, not an operating product.<br/>Synthetic records only. No transfers or accounting entries.</p><button onClick={()=>setMotion(!motion)} className="motion-toggle" aria-pressed={!motion}>{motion?"Pause motion":"Enable motion"}</button></div></footer>
   </main>
   <dialog ref={dialog} className="memo-dialog" onClose={onClosed} onClick={e=>{if(e.target===e.currentTarget)close()}} aria-labelledby="dialog-title" data-lenis-prevent>

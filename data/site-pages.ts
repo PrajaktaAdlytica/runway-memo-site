@@ -81,5 +81,5 @@ export const modulePages:MemoPageData[]=offers.map((offer,i)=>({slug:moduleSlugs
 export const navigationGroups=[
  {title:"The product",links:[{href:"/product",label:"Product overview"},{href:"/how-it-works",label:"How it works"},{href:"/demo",label:"Synthetic demo"},...offers.map((o,i)=>({href:`/modules/${moduleSlugs[i]}`,label:o.title}))]},
  {title:"For your role",links:[{href:"/for-owners",label:"Business owners"},{href:"/for-accountants",label:"Accountants & CFOs"},{href:"/pilot",label:"Pilot & test pricing"},{href:"/contact",label:"Discuss a pilot"}]},
- {title:"Inside the file",links:[{href:"/sign-in",label:"Sign in preview"},{href:"/about",label:"About RunwayMemo"},{href:"/about#team",label:"Team"},{href:"/controls",label:"Controls & limits"},{href:"/faq",label:"Questions & answers"},{href:"/privacy",label:"Privacy & deletion"},{href:"/preview-terms",label:"Preview use"}]},
+ {title:"Inside the file",links:[{href:"/sign-in",label:"Sign in preview"},{href:"/about",label:"About RunwayMemo"},{href:"/team",label:"Team"},{href:"/controls",label:"Controls & limits"},{href:"/faq",label:"Questions & answers"},{href:"/privacy",label:"Privacy & deletion"},{href:"/preview-terms",label:"Preview use"}]},
 ];

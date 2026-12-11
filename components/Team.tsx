@@ -22,13 +22,14 @@ const people = [
   }
 ];
 
-export function Team() {
+export function Team({ standalone = false, showPageLink = false }) {
+  const Heading = standalone ? "h1" : "h2";
   return (
     <section className="portfolio-team team-runwaymemo" id="team" aria-labelledby="team-heading">
       <div className="portfolio-team-inner">
         <header className="portfolio-team-intro">
           <p className="portfolio-team-location">New York, United States</p>
-          <h2 id="team-heading">Meet the RunwayMemo team</h2>
+          <Heading className="portfolio-team-heading" id="team-heading">Meet the RunwayMemo team</Heading>
           <p>We work on the weekly handoff between business owners and accountants, from changes in cash to the next decision.</p>
         </header>
         <ul className="portfolio-team-profiles" role="list">
@@ -47,6 +48,7 @@ export function Team() {
             </li>
           ))}
         </ul>
+        {showPageLink && <p className="portfolio-team-page-link"><a href="/team">View the Team page</a></p>}
         <p className="portfolio-team-note">Fictional team profiles with generated portraits.</p>
       </div>
     </section>
